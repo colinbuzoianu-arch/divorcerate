@@ -15,7 +15,6 @@ const LAST_UPDATED = "18. November 2026";
 const CONTACT = "support.coupleiq@gmail.com";
 const PRIVACY_CONTACT = "contact@verumsell.com";
 const OPERATOR = "Verumsell SRL";
-const OPERATOR_DETAILS = "Bvd. 16 Decembrie 1989, nr. 11, 300200 Timișoara, Rumänien, Steuernummer (CUI) 51132090, Handelsregister J2025002367001";
 const SITE = "splitornot.com";
 
 export default function LegalPageDe() {
@@ -41,7 +40,7 @@ export default function LegalPageDe() {
             Datenschutzerklärung & Nutzungsbedingungen
           </h1>
           <p style={{ fontSize: 15, color: "#666", lineHeight: 1.7, marginBottom: "2rem", paddingBottom: "1.5rem", borderBottom: "1px solid #f5f5f3" }}>
-            Dieses Dokument umfasst sowohl unsere Datenschutzerklärung als auch unsere Nutzungsbedingungen für <strong>CoupleIQ</strong>, erreichbar unter <strong>{SITE}</strong>. CoupleIQ wird von <strong>{OPERATOR}</strong> ({OPERATOR_DETAILS}) betrieben, dem Verantwortlichen im Sinne der DSGVO. Für Datenschutz- oder Auskunftsanfragen wende dich an <strong>{PRIVACY_CONTACT}</strong>. Mit der Nutzung von CoupleIQ stimmst du beiden Teilen unten zu.
+            Dieses Dokument umfasst sowohl unsere Datenschutzerklärung als auch unsere Nutzungsbedingungen für <strong>CoupleIQ</strong>, erreichbar unter <strong>{SITE}</strong>. CoupleIQ wird von <a href="https://www.verumsell.com/about#company" style={{ color: "inherit" }}><strong>{OPERATOR}</strong></a> betrieben, dem Verantwortlichen im Sinne der DSGVO. Für Datenschutz- oder Auskunftsanfragen wende dich an <strong>{PRIVACY_CONTACT}</strong>. Mit der Nutzung von CoupleIQ stimmst du beiden Teilen unten zu.
           </p>
 
           <Section title="Datenschutzerklärung">

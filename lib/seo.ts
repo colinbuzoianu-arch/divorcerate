@@ -19,7 +19,6 @@ export function organizationLd() {
     "@context": "https://schema.org",
     ...ORG,
     email: "contact@verumsell.com",
-    address: { "@type": "PostalAddress", streetAddress: "Bvd. 16 Decembrie 1989, nr. 11", postalCode: "300200", addressLocality: "Timișoara", addressCountry: "RO" },
   };
 }
 
