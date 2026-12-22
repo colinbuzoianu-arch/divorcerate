@@ -14,6 +14,7 @@ const LAST_UPDATED   = "18 November 2026";
 const CONTACT        = "support.coupleiq@gmail.com";   // support
 const PRIVACY_CONTACT = "contact@verumsell.com";        // data / privacy requests
 const OPERATOR       = "Verumsell SRL";
+const OPERATOR_DETAILS = "Bvd. 16 Decembrie 1989, nr. 11, 300200 Timișoara, Romania, company ID (CUI) 51132090, Trade Register J2025002367001";
 const SITE           = "splitornot.com";
 
 export default function LegalPage() {
@@ -39,7 +40,7 @@ export default function LegalPage() {
             Privacy Policy & Terms of Service
           </h1>
           <p style={{ fontSize: 15, color: "#666", lineHeight: 1.7, marginBottom: "2rem", paddingBottom: "1.5rem", borderBottom: "1px solid #f5f5f3" }}>
-            This document covers both our Privacy Policy and Terms of Service for <strong>CoupleIQ</strong>, accessible at <strong>{SITE}</strong>. CoupleIQ is operated by <strong>{OPERATOR}</strong>, the data controller. For privacy or data-protection requests, contact <strong>{PRIVACY_CONTACT}</strong>. By using CoupleIQ you agree to both policies below.
+            This document covers both our Privacy Policy and Terms of Service for <strong>CoupleIQ</strong>, accessible at <strong>{SITE}</strong>. CoupleIQ is operated by <strong>{OPERATOR}</strong> ({OPERATOR_DETAILS}), the data controller. For privacy or data-protection requests, contact <strong>{PRIVACY_CONTACT}</strong>. By using CoupleIQ you agree to both policies below.
           </p>
 
           {/* PRIVACY POLICY */}
